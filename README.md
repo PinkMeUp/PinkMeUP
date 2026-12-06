@@ -2,43 +2,24 @@
 
 🚀 **Live Application:** https://pink-me-up-sage.vercel.app/
 
-A full-stack appointment booking platform developed for PinkMeUp Beauty Spa & Academy to streamline beauty service bookings, improve client management and reduce administrative challenges associated with manual appointment scheduling. The system provides an online booking experience, service information, authentication and booking management, supported by a centralised backend and database.
+A full-stack appointment booking platform developed for PinkMeUp Beauty Spa & Academy to modernise service bookings, improve client management and streamline business operations. The project translates real-world client requirements and UML system designs into a practical web-based solution.
 
 ## Overview
 
-PinkMeUp is a client-focused web application designed to modernise appointment management for a beauty spa offering hair styling, braiding and nail services.
+PinkMeUp is a web-based booking system designed for a beauty spa offering hair styling, braiding and nail services.
 
-The project addresses operational challenges associated with phone-based bookings, WhatsApp enquiries, walk-in appointments, manual record keeping and booking conflicts.
+The project addresses operational challenges associated with phone and WhatsApp bookings, walk-in appointments, delayed responses, double bookings, manual record keeping and limited business performance visibility.
 
-The platform aims to provide a centralised digital solution that improves booking accessibility, administrative efficiency and visibility into business performance.
+The platform aims to centralise appointment management while improving the experience for both clients and spa administrators.
 
 ## Key Features
 
-### Online Appointment Booking
-- Browse available beauty services.
-- Access service information and details.
-- Submit appointment booking requests.
-- Manage the appointment booking process through the web platform.
-- Reduce reliance on manual booking channels.
-
-### Authentication and User Management
-- User authentication and account access.
-- JWT-based authentication.
-- Google OAuth integration.
-- Secure communication between the frontend and backend.
-
-### Beauty Services and Academy
-- Dedicated presentation of beauty spa services.
-- Information about hair styling, braiding and nail services.
-- Beauty Academy information and promotional content.
-- Digital presentation of the spa's services and offerings.
-
-### Management and Reporting
-- Centralised booking information.
-- Booking trend analysis.
-- Service popularity reporting.
-- Stylist rating insights.
-- Business performance visibility.
+- **Online Booking:** Digital appointment booking and management.
+- **Service Discovery:** Explore available beauty services and offerings.
+- **Authentication:** JWT-based authentication and Google OAuth integration.
+- **Client Management:** Centralised user and booking information.
+- **Business Reporting:** Insights into booking trends, service popularity and stylist ratings.
+- **Beauty Academy:** Digital presentation and promotion of academy offerings.
 
 ## Technology Stack
 
@@ -49,87 +30,51 @@ The platform aims to provide a centralised digital solution that improves bookin
 | Database | MongoDB Atlas |
 | Authentication | JWT, Google OAuth |
 | API Architecture | RESTful APIs |
-| Version Control | Git, GitHub |
+| API Versioning | `/api/v1` |
 | Frontend Deployment | Vercel |
 | Backend Deployment | Render |
 
-## System Architecture
+## System Design & Architecture
 
-The application follows a client-server architecture.
+The project follows a client-server architecture, with a React frontend communicating with a Node.js and Express backend through REST APIs. MongoDB Atlas provides persistent data storage.
 
-**Frontend**
+The development process incorporates requirements analysis and UML modelling to translate stakeholder needs and business processes into system specifications and application functionality.
 
-A React-based user interface providing access to the platform's service information, authentication and appointment booking functionality.
+**Key design activities include:**
+- Stakeholder engagement and requirements gathering.
+- UML modelling and system design.
+- Translation of business requirements into functional requirements.
+- Mapping system requirements to application components.
+- Full-stack implementation and backend integration.
 
-**Backend**
+## My Role & Contributions
 
-A Node.js and Express.js backend responsible for handling API requests, authentication and application business logic.
+**Makovha Thendo Leon — Team Leader, Full-Stack Developer & UML Design Lead**
 
-**Database**
-
-MongoDB Atlas provides persistent storage for application data, including user and booking information.
-
-**API Integration**
-
-The frontend communicates with the backend through REST API endpoints using the `/api/v1` API structure.
-
-**Authentication**
-
-JWT-based authentication and Google OAuth integration support user authentication and access to protected functionality.
-
-## UI and Design
-
-The platform uses a modern, elegant visual identity appropriate for a beauty and wellness business.
-
-- **Cormorant Garamond:** Editorial-style typography for visual hierarchy and branding.
-- **Inter:** Clean, modern typography for interface elements and readability.
-- Responsive web interface designed around usability and accessibility.
-
-## Deployment
-
-The application is deployed using:
-
-- **Frontend:** Vercel
-- **Backend:** Render
-- **Database:** MongoDB Atlas
-
-### Live Demo
-
-Explore the deployed application:
-
-**https://pink-me-up-sage.vercel.app/**
+- Led a six-member development team under Team 19, NextGen Technologies.
+- Coordinated project activities, team collaboration and development tasks.
+- Engaged directly with the client to understand business needs and operational challenges.
+- Conducted requirements analysis and contributed to UML modelling.
+- Translated client requirements into system specifications, design models and actionable development tasks.
+- Contributed to frontend development, including the landing page.
+- Worked on authentication, backend integration and appointment booking functionality.
+- Contributed to translating business processes into practical software functionality.
 
 ## Project Team
 
-**Team 19 — NextGen Technologies**
-
+**Team 19 — NextGen Technologies**  
 University of the Witwatersrand
 
-## My Role and Contributions
+## Deployment
 
-**Makovha Thendo Leon — Team Leader & Full-Stack Developer**
+**Frontend:** Vercel  
+**Backend:** Render  
+**Database:** MongoDB Atlas
 
-Led a six-member development team throughout the project, coordinating development activities and stakeholder engagement.
+## Live Demo
 
-Key contributions included:
-
-- Led project conceptualisation, planning and team coordination.
-- Engaged with the client to understand business requirements and operational challenges.
-- Translated stakeholder feedback into actionable development requirements.
-- Contributed to the React-based frontend and landing page.
-- Implemented authentication functionality and backend integration.
-- Contributed to the appointment booking workflow.
-- Worked with Node.js, Express.js and MongoDB Atlas to support backend functionality.
-- Contributed to the development of a practical digital solution aligned with the client's business needs.
-
-## Project Objectives
-
-The project demonstrates the application of software engineering principles to a real-world business problem, combining full-stack web development, database management, authentication, API integration, stakeholder engagement and collaborative project leadership.
+[Explore PinkMeUp Beauty Spa & Academy](https://pink-me-up-sage.vercel.app/)
 
 ## Repository
 
-**Project:** PinkMeUp Beauty Spa & Academy
-
-**Developer:** Makovha Thendo Leon
-
-[View source code on GitHub](https://github.com/MakovhaThendo/PinkMe_UP)
+[View Source Code on GitHub](https://github.com/MakovhaThendo/PinkMe_UP)
